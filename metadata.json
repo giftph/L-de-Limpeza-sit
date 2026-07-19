@@ -1,0 +1,6 @@
+{
+  "name": "L de Limpeza",
+  "description": "Excelência e Rigor em Limpeza Comercial, Industrial e Pós-Obra em Goiânia e Região.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
