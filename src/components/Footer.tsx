@@ -26,7 +26,7 @@ export default function Footer() {
               L <span className="text-brand-vibrant">DE</span> LIMPEZA
             </span>
             <p className="text-slate-300 text-sm max-w-sm leading-relaxed">
-              Soluções técnicas completas em higienização pós-obra, manutenção industrial, predial e suporte 360º de assepsia para eventos. Atendimento especializado em Goiânia e região.
+              Soluções técnicas completas em limpeza pós-obra, limpeza comercial de alto padrão, residencial e suporte para eventos. Atendimento especializado em Goiânia e região.
             </p>
           </div>
 

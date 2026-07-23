@@ -18,10 +18,10 @@ export const servicesData: Service[] = [
     id: 'mudanca',
     title: 'Limpeza Pré e Pós-Mudança',
     shortDescription: 'Organização, assepsia profunda e preparação completa para a transição de imóveis residenciais ou corporativos.',
-    longDescription: 'Mudar de endereço exige energia e tempo. Cuidamos de toda a higienização do novo espaço antes da chegada dos móveis (pré-mudança) ou limpamos o imóvel desocupado para entrega de chaves (pós-mudança), garantindo uma experiência de transição sem dores de cabeça.',
+    longDescription: 'Mudar de endereço exige energia e tempo. Cuidamos de toda a limpeza do novo espaço antes da chegada dos móveis (pré-mudança) ou limpamos o imóvel desocupado para entrega de chaves (pós-mudança), garantindo uma experiência de transição sem dores de cabeça.',
     iconName: 'Truck',
     benefits: [
-      'Higienização profunda de armários por dentro e por fora',
+      'Limpeza profunda de armários por dentro e por fora',
       'Desinfecção total de áreas úmidas (banheiros e cozinhas)',
       'Remoção de marcas de fita e resíduos de embalagem',
       'Prontidão para ocupação imediata pós-serviço'
@@ -43,7 +43,7 @@ export const servicesData: Service[] = [
   {
     id: 'eventos',
     title: 'Suporte 360º para Eventos',
-    shortDescription: 'Atuação completa: higienização pré-montagem, manutenção permanente durante e limpeza total pós-término.',
+    shortDescription: 'Atuação completa: limpeza pré-montagem, manutenção permanente durante e limpeza total pós-término.',
     longDescription: 'Para feiras, shows, casamentos, exposições e corporativos. Garantimos que a infraestrutura esteja sempre limpa, com reposição constante de insumos e banheiros impecáveis, além de uma força de choque para devolução rápida do espaço limpo.',
     iconName: 'Calendar',
     benefits: [
@@ -65,7 +65,7 @@ export const projectsData: Project[] = [
     area: '450m²',
     duration: '2 dias',
     description: 'Entrega técnica minuciosa de uma residência contemporânea. Remoção de névoa de gesso, respingos de tinta acrílica em rodapés e polimento detalhado de porcelanatos e esquadrias de alumínio preto fosco.',
-    highlights: ['Polimento de vidros duplos', 'Higienização de sancas com LED', 'Limpeza técnica de mármores importados']
+    highlights: ['Polimento de vidros duplos', 'Limpeza de sancas com LED', 'Limpeza técnica de mármores importados']
   },
   {
     id: 'p5',
@@ -75,8 +75,8 @@ export const projectsData: Project[] = [
     imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800',
     area: '380m²',
     duration: 'Período Noturno',
-    description: 'Higienização e desinfecção completa de consultórios médicos, recepção e escritórios executivos. Aplicação de protocolos rígidos de assepsia de superfícies de contato e banheiros sociais.',
-    highlights: ['Desinfecção hospitalar com laudo', 'Polimento de mármore e vidros internos', 'Higienização profunda de estofados e cadeiras']
+    description: 'Limpeza e desinfecção completa de consultórios médicos, recepção e escritórios executivos. Aplicação de protocolos rígidos de assepsia de superfícies de contato e banheiros sociais.',
+    highlights: ['Desinfecção hospitalar com laudo', 'Polimento de mármore e vidros internos', 'Limpeza profunda de estofados e cadeiras']
   },
   {
     id: 'p6',
@@ -105,7 +105,7 @@ export const testimonialsData: Testimonial[] = [
     name: 'Carla Vasconcelos',
     role: 'Gerente de Operações',
     company: 'Nexus Corporate',
-    text: 'A parceria com a L de Limpeza na higienização diária de nossas lajes corporativas no Setor Marista é exemplar. O ambiente é mantido com um nível de assepsia impecável e uma aromatização sutil maravilhosa, superando todas as nossas expectativas e encantando nossos parceiros.',
+    text: 'A parceria com a L de Limpeza na limpeza diária de nossas lajes corporativas no Setor Marista é exemplar. O ambiente é mantido com um nível de assepsia impecável e uma aromatização sutil maravilhosa, superando todas as nossas expectativas e encantando nossos parceiros.',
     rating: 5
   },
   {

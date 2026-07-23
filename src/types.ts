@@ -27,3 +27,4 @@ export interface Testimonial {
   text: string;
   rating: number;
 }
+

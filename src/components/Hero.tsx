@@ -2,6 +2,8 @@ import React from 'react';
 import { Sparkles, MessageSquare, ArrowRight } from 'lucide-react';
 import { motion } from 'motion/react';
 
+const watermarkLogo = new URL('../assets/images/l_de_limpeza_logo_1784651626634.jpg', import.meta.url).href;
+
 export default function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -49,6 +51,16 @@ export default function Hero() {
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-dark/10 rounded-full blur-3xl"></div>
       </div>
 
+      {/* Brand Watermark */}
+      <div className="absolute right-4 bottom-4 md:right-16 md:top-1/2 md:-translate-y-1/2 w-48 h-48 md:w-[440px] md:h-[440px] opacity-[0.24] pointer-events-none select-none z-10 mix-blend-screen filter contrast-125 brightness-110">
+        <img
+          src={watermarkLogo}
+          alt="L de Limpeza Marca d'água"
+          className="w-full h-full object-contain"
+          referrerPolicy="no-referrer"
+        />
+      </div>
+
       <div className="container mx-auto px-4 md:px-6 relative z-10 w-full">
         <motion.div
           variants={containerVariants}
@@ -72,9 +84,9 @@ export default function Hero() {
             variants={itemVariants}
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-[1.1] tracking-tight"
           >
-            Excelência e Rigor em Higienização{' '}
+            Excelência e Rigor em Limpeza{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-vibrant to-emerald-400 drop-shadow-sm">
-              Comercial e Industrial.
+              Comercial & Residencial de Luxo.
             </span>
           </motion.h1>
 
@@ -83,7 +95,7 @@ export default function Hero() {
             variants={itemVariants}
             className="text-lg md:text-xl text-slate-200 mb-10 leading-relaxed max-w-2xl font-light"
           >
-            Soluções completas de higienização técnica sob medida para pós-obra, galpões, indústrias, escritórios corporativos e eventos de grande porte em Goiânia e região. Ambientes seguros, asseptizados e impecáveis.
+            Soluções completas de limpeza técnica sob medida para pós-obra, escritórios, consultórios, residências de alto padrão e eventos de grande porte em Goiânia e região. Ambientes limpos, saudáveis e impecáveis.
           </motion.p>
 
           {/* Actions */}

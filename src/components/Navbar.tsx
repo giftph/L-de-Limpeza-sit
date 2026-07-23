@@ -20,10 +20,11 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Serviços', href: '#servicos' },
-    { name: 'Montar Orçamento', href: '#simulador' },
-    { name: 'Portfólio', href: '#portfolio' },
+    { name: 'Orçamento', href: '#simulador' },
     { name: 'Antes & Depois', href: '#antes-depois' },
-    { name: 'Depoimentos', href: '#depoimentos' },
+    { name: 'Portfólio', href: '#portfolio' },
+    { name: 'Regiões', href: '#regioes' },
+    { name: 'FAQ', href: '#faq' },
     { name: 'Contato', href: '#contato' }
   ];
 

@@ -81,7 +81,7 @@ export default function Testimonials() {
           </div>
           <div className="space-y-1 border-t sm:border-t-0 sm:border-l border-white/10 pt-4 sm:pt-0 sm:pl-16">
             <span className="text-3xl font-extrabold text-white block">120k m²</span>
-            <span className="text-xs uppercase tracking-wider text-slate-400 font-bold">Área Total Higienizada</span>
+            <span className="text-xs uppercase tracking-wider text-slate-400 font-bold">Área Total Limpa</span>
           </div>
           <div className="space-y-1 border-t sm:border-t-0 sm:border-l border-white/10 pt-4 sm:pt-0 sm:pl-16">
             <span className="text-3xl font-extrabold text-white block">4.9/5</span>

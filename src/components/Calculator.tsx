@@ -27,7 +27,7 @@ const serviceStyles: ServiceStyle[] = [
   { 
     id: 'mudanca', 
     name: 'Limpeza Pré ou Pós-Mudança',
-    defaultMsg: 'Olá! Preciso de uma higienização profunda para mudança (assepsia pré ou pós-mudança) para deixar o imóvel pronto para morar.'
+    defaultMsg: 'Olá! Preciso de uma limpeza profunda para mudança (pré ou pós-mudança) para deixar o imóvel pronto para morar.'
   }
 ];
 
@@ -211,7 +211,7 @@ export default function Calculator() {
 
               <div className="space-y-4 bg-white/5 p-5 rounded-2xl border border-white/10">
                 <div className="flex justify-between items-center text-xs border-b border-white/5 pb-2.5">
-                  <span className="text-slate-400">Estilo de Higienização:</span>
+                  <span className="text-slate-400">Estilo de Limpeza:</span>
                   <span className="font-bold text-brand-vibrant text-right">
                     {serviceStyles.find((s) => s.id === selectedService)?.name}
                   </span>

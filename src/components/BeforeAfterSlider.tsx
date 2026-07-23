@@ -33,8 +33,8 @@ const scenes: Scene[] = [
     label: 'Limpeza comercial',
     beforeImg: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200', 
     afterImg: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=1200',  
-    beforeDesc: 'Mobiliário com poeira acumulada, marcas de uso em vidros e carpetes sem higienização adequada.',
-    afterDesc: 'Superfícies desinfetadas, carpetes higienizados com extratora e vidros perfeitamente polidos.'
+    beforeDesc: 'Mobiliário com poeira acumulada, marcas de uso em vidros e carpetes sem limpeza adequada.',
+    afterDesc: 'Superfícies desinfetadas, carpetes limpos com extratora e vidros perfeitamente polidos.'
   }
 ];
 

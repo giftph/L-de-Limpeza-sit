@@ -25,7 +25,7 @@ export default function Services() {
     } else if (cleanTitle.includes('obra')) {
       customText = 'Olá! Preciso de uma *Limpeza Pós-Obra Especializada* para remover resíduos finos de construção, rejunte e poeira de gesso. Gostaria de agendar uma vistoria técnica gratuita.';
     } else if (cleanTitle.includes('evento')) {
-      customText = 'Olá! Gostaria de um orçamento para *Suporte 360º para Eventos*. Preciso de equipe de higienização e manutenção de banheiros/espaço.';
+      customText = 'Olá! Gostaria de um orçamento para *Suporte 360º para Eventos*. Preciso de equipe de limpeza e manutenção de banheiros/espaço.';
     } else {
       customText = `Olá! Gostaria de solicitar um orçamento para o serviço de *${serviceTitle}*. Podem me ajudar?`;
     }

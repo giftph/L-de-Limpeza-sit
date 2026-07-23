@@ -11,8 +11,11 @@ import BeforeAfterSlider from './components/BeforeAfterSlider';
 import Calculator from './components/Calculator';
 import Portfolio from './components/Portfolio';
 import Testimonials from './components/Testimonials';
+import ServiceAreas from './components/ServiceAreas';
+import FAQ from './components/FAQ';
 import ContactForm from './components/ContactForm';
 import Footer from './components/Footer';
+import WhatsAppFloat from './components/WhatsAppFloat';
 
 export default function App() {
   return (
@@ -24,10 +27,13 @@ export default function App() {
         <Calculator />
         <BeforeAfterSlider />
         <Portfolio />
+        <ServiceAreas />
+        <FAQ />
         <Testimonials />
         <ContactForm />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }
