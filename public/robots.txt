@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ldelimpeza.com.br/sitemap.xml

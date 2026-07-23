@@ -38,10 +38,10 @@ export default function Portfolio() {
               Nosso Portfólio
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-none">
-              Nosso Padrão de Qualidade na Prática
+              Projetos de Limpeza Realizados em Goiânia
             </h2>
             <p className="text-slate-600 text-base md:text-lg">
-              Veja resultados reais de limpezas complexas executadas com sucesso por nossa equipe técnica em Goiânia e arredores.
+              Confira os resultados reais de limpezas pós-obra, comerciais e residenciais executadas com rigor e pontualidade em Goiânia e região metropolitana.
             </p>
           </div>
 
@@ -83,7 +83,10 @@ export default function Portfolio() {
                 {/* Background Image */}
                 <img
                   src={project.imageUrl}
-                  alt={project.title}
+                  alt={`Projeto de Limpeza em Goiânia - ${project.title}`}
+                  width="800"
+                  height="600"
+                  loading="lazy"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
 
@@ -123,6 +126,26 @@ export default function Portfolio() {
             ))}
           </AnimatePresence>
         </motion.div>
+
+        {/* Social Proof Stats Banner */}
+        <div className="mt-16 bg-slate-900 rounded-3xl p-8 text-white border border-slate-800 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center shadow-2xl">
+          <div className="space-y-1">
+            <p className="text-3xl md:text-4xl font-extrabold text-brand-vibrant">+5 Anos</p>
+            <p className="text-xs text-slate-300 font-medium">De Excelência em Goiânia</p>
+          </div>
+          <div className="space-y-1">
+            <p className="text-3xl md:text-4xl font-extrabold text-brand-vibrant">+350</p>
+            <p className="text-xs text-slate-300 font-medium">Obras & Ambientes Entregues</p>
+          </div>
+          <div className="space-y-1">
+            <p className="text-3xl md:text-4xl font-extrabold text-brand-vibrant">+120.000m²</p>
+            <p className="text-xs text-slate-300 font-medium">De Área Higienizada</p>
+          </div>
+          <div className="space-y-1">
+            <p className="text-3xl md:text-4xl font-extrabold text-brand-vibrant">100%</p>
+            <p className="text-xs text-slate-300 font-medium">Garantia de Satisfação</p>
+          </div>
+        </div>
       </div>
 
       {/* Project Details Modal */}

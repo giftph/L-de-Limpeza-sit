@@ -46,10 +46,10 @@ export default function Services() {
             Nossas Especialidades
           </span>
           <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight mt-2">
-            Soluções Técnicas de Alta Performance
+            Serviços de Limpeza Profissional e Pós-Obra em Goiânia
           </h2>
           <p className="text-slate-600 mt-4 text-lg">
-            Combinamos maquinário industrial de ponta, produtos de assepsia profissional e equipes altamente qualificadas para atender sua demanda com máxima precisão.
+            Combinamos maquinário industrial de ponta, produtos de alta assepsia e equipes capacitadas para <strong>limpeza pós-obra, comercial, pós-reforma e residencial</strong> em Goiânia e região metropolitana.
           </p>
         </div>
 
@@ -105,7 +105,27 @@ export default function Services() {
           })}
         </div>
 
-
+        {/* Section Conversion CTA */}
+        <div className="mt-16 bg-gradient-to-r from-brand-dark to-brand-deep p-8 rounded-3xl text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+          <div className="space-y-2 text-center md:text-left">
+            <h3 className="text-xl md:text-2xl font-extrabold text-white">
+              Precisa de uma equipe de limpeza especializada em Goiânia?
+            </h3>
+            <p className="text-slate-300 text-sm max-w-2xl">
+              Agende uma vistoria técnica sem compromisso. Avaliamos seu espaço em qualquer setor de Goiânia e região metropolitana.
+            </p>
+          </div>
+          <a
+            href="https://wa.me/5562981784453?text=Olá!%20Gostaria%20de%20agendar%20uma%20vistoria%20técnica%20gratuita%20para%20serviço%20de%20limpeza."
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Agendar vistoria técnica no WhatsApp"
+            className="bg-brand-vibrant hover:bg-emerald-400 text-brand-dark font-extrabold px-8 py-4 rounded-xl transition-all shadow-lg hover:shadow-brand-vibrant/20 text-sm md:text-base whitespace-nowrap shrink-0 flex items-center gap-2"
+          >
+            <MessageSquare className="w-5 h-5 fill-current" />
+            <span>Agendar Vistoria Grátis</span>
+          </a>
+        </div>
       </div>
 
       {/* Details Modal */}

@@ -107,6 +107,7 @@ export default function ServiceAreas() {
               <Search className="w-5 h-5 text-slate-400 absolute left-4 pointer-events-none" />
               <input
                 type="text"
+                aria-label="Buscar bairro ou cidade em Goiânia e Região Metropolitana"
                 placeholder="Busque seu bairro ou cidade (ex: Marista, Bueno, Anápolis)..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}

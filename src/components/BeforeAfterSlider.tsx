@@ -104,10 +104,10 @@ export default function BeforeAfterSlider() {
               Resultado Comprovado
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-none">
-              O poder da limpeza especializada
+              Resultados de Limpeza Pós-Obra e Comercial em Goiânia
             </h2>
             <p className="text-slate-600 text-lg leading-relaxed">
-              Arraste a barra central do simulador para comparar visualmente o estado de ambientes complexos antes e depois da atuação de choque da equipe <strong>L de Limpeza</strong>.
+              Arraste a barra central do simulador para comparar visualmente o estado dos ambientes antes e depois da atuação técnica da equipe <strong>L de Limpeza em Goiânia</strong>.
             </p>
 
             {/* Scene Selector */}
@@ -161,7 +161,10 @@ export default function BeforeAfterSlider() {
               {/* After Image (Base) */}
               <img
                 src={activeScene.afterImg}
-                alt="Depois do serviço"
+                alt={`Depois da limpeza profissional em Goiânia - ${activeScene.label}`}
+                width="1200"
+                height="675"
+                loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover pointer-events-none"
               />
               <div className="absolute bottom-4 right-4 bg-brand-dark/80 backdrop-blur-md text-white text-xs font-extrabold uppercase tracking-widest px-3 py-1.5 rounded-lg pointer-events-none z-10">
@@ -175,7 +178,10 @@ export default function BeforeAfterSlider() {
               >
                 <img
                   src={activeScene.beforeImg}
-                  alt="Antes do serviço"
+                  alt={`Antes da limpeza profissional em Goiânia - ${activeScene.label}`}
+                  width="1200"
+                  height="675"
+                  loading="lazy"
                   className="absolute inset-0 w-full h-full object-cover pointer-events-none"
                   style={{ width: containerRef.current?.getBoundingClientRect().width }}
                 />
@@ -186,7 +192,17 @@ export default function BeforeAfterSlider() {
 
               {/* Slider Handle Line */}
               <div
-                className="absolute top-0 bottom-0 w-1 bg-white z-20 cursor-ew-resize flex items-center justify-center shadow-2xl"
+                role="slider"
+                aria-label="Comparativo antes e depois de limpeza"
+                aria-valuenow={Math.round(sliderPosition)}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === 'ArrowLeft') setSliderPosition(Math.max(0, sliderPosition - 5));
+                  if (e.key === 'ArrowRight') setSliderPosition(Math.min(100, sliderPosition + 5));
+                }}
+                className="absolute top-0 bottom-0 w-1 bg-white z-20 cursor-ew-resize flex items-center justify-center shadow-2xl focus:outline-none focus:ring-2 focus:ring-brand-vibrant"
                 style={{ left: `${sliderPosition}%` }}
               >
                 {/* Interactive Knob */}

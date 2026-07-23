@@ -68,13 +68,13 @@ export default function Calculator() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-brand-dark font-bold tracking-widest uppercase text-xs bg-brand-dark/10 px-3 py-1 rounded-full mb-4 inline-block">
-            Escopo Sob Medida
+            Orçamento Personalizado
           </span>
           <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight mt-2">
-            Desenhe as Especificações do seu Projeto
+            Simulador de Orçamento de Limpeza em Goiânia
           </h2>
           <p className="text-slate-600 mt-4 text-base md:text-lg">
-            Como cada ambiente possui particularidades únicas no grau de sujidade e tipos de resíduos, nós avaliamos cada caso individualmente. Use o simulador abaixo para nos enviar os detalhes exatos e agendar sua vistoria.
+            Selecione o tipo de serviço, metragem estimada e grau de sujeira para solicitar sua <strong>vistoria técnica gratuita em Goiânia</strong> e região metropolitana.
           </p>
         </div>
 

@@ -42,7 +42,10 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           src="https://images.unsplash.com/photo-1581578731548-c64695cc6958?auto=format&fit=crop&q=80&w=2070"
-          alt="Serviço Profissional de Limpeza Industrial e Comercial"
+          alt="Serviço Profissional de Limpeza em Goiânia"
+          width="2070"
+          height="1380"
+          loading="eager"
           className="w-full h-full object-cover opacity-35"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-brand-deep/95 via-brand-deep/80 to-transparent"></div>
@@ -51,12 +54,15 @@ export default function Hero() {
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-dark/10 rounded-full blur-3xl"></div>
       </div>
 
-      {/* Brand Watermark */}
-      <div className="absolute right-4 bottom-4 md:right-16 md:top-1/2 md:-translate-y-1/2 w-48 h-48 md:w-[440px] md:h-[440px] opacity-[0.24] pointer-events-none select-none z-10 mix-blend-screen filter contrast-125 brightness-110">
+      {/* Premium Centered Brand Watermark */}
+      <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[85vw] max-w-[850px] aspect-square opacity-[0.05] pointer-events-none select-none z-0 mix-blend-screen filter grayscale brightness-125 contrast-110 flex items-center justify-center p-4">
         <img
           src={watermarkLogo}
-          alt="L de Limpeza Marca d'água"
-          className="w-full h-full object-contain"
+          alt="L de Limpeza Marca d'água Goiânia"
+          width="850"
+          height="850"
+          loading="eager"
+          className="w-full h-full object-contain filter drop-shadow-sm"
           referrerPolicy="no-referrer"
         />
       </div>
@@ -75,27 +81,27 @@ export default function Hero() {
           >
             <Sparkles className="w-4 h-4 text-brand-vibrant animate-pulse" />
             <span className="text-brand-vibrant text-xs font-extrabold uppercase tracking-widest">
-              Atendimento Premium Comercial & Residencial de Luxo
+              Empresa de Limpeza Especializada em Goiânia - GO
             </span>
           </motion.div>
 
-          {/* Main Title */}
+          {/* Main Title - Single H1 for Page SEO */}
           <motion.h1
             variants={itemVariants}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-[1.1] tracking-tight"
+            className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-[1.1] tracking-tight"
           >
-            Excelência e Rigor em Limpeza{' '}
+            Limpeza Pós-Obra, Comercial e Residencial{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-vibrant to-emerald-400 drop-shadow-sm">
-              Comercial & Residencial de Luxo.
+              em Goiânia e Região.
             </span>
           </motion.h1>
 
           {/* Description */}
           <motion.p
             variants={itemVariants}
-            className="text-lg md:text-xl text-slate-200 mb-10 leading-relaxed max-w-2xl font-light"
+            className="text-base sm:text-lg md:text-xl text-slate-200 mb-10 leading-relaxed max-w-2xl font-light"
           >
-            Soluções completas de limpeza técnica sob medida para pós-obra, escritórios, consultórios, residências de alto padrão e eventos de grande porte em Goiânia e região. Ambientes limpos, saudáveis e impecáveis.
+            Soluções completas de <strong>limpeza profissional e pós-obra em Goiânia</strong>. Equipe especializada para imóveis residenciais de luxo, escritórios corporativos, consultórios e eventos com suporte 360º.
           </motion.p>
 
           {/* Actions */}
@@ -104,22 +110,24 @@ export default function Hero() {
             className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center"
           >
             <a
-              href="https://wa.me/5562981784453"
+              href="https://wa.me/5562981784453?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20grátis%20para%20serviço%20de%20limpeza%20em%20Goiânia."
               target="_blank"
               rel="noreferrer"
               id="hero-whatsapp-cta"
+              aria-label="Solicitar orçamento de limpeza no WhatsApp"
               className="bg-brand-dark hover:bg-brand-deep text-white px-8 py-4 rounded-xl font-bold text-lg btn-hover-effect transition-all flex items-center justify-center gap-3 shadow-lg shadow-brand-dark/20 group"
             >
               <MessageSquare className="w-5 h-5 text-brand-vibrant fill-brand-vibrant transition-transform group-hover:scale-110" />
-              <span>Falar no WhatsApp</span>
+              <span>Solicitar Orçamento Grátis</span>
             </a>
             <a
               href="#simulador"
               onClick={(e) => handleScrollTo(e, '#simulador')}
               id="hero-simulator-cta"
+              aria-label="Ir para o simulador de orçamento de limpeza"
               className="bg-white/10 hover:bg-white/15 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-xl font-bold text-lg transition-all text-center flex items-center justify-center gap-2 hover:border-brand-vibrant/40"
             >
-              <span>Simular Orçamento</span>
+              <span>Simular Preço Online</span>
               <ArrowRight className="w-4 h-4 text-brand-vibrant" />
             </a>
           </motion.div>
