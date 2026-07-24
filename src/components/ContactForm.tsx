@@ -114,10 +114,13 @@ export default function ContactForm() {
                           className="w-full px-4 py-3.5 rounded-xl border border-slate-200 focus:border-brand-dark focus:ring-1 focus:ring-brand-dark outline-none transition-all bg-white text-sm cursor-pointer"
                         >
                           <option disabled value="Tipo de Serviço">Tipo de Serviço</option>
-                          <option value="Limpeza Comercial de Alto Padrão">Limpeza Comercial</option>
-                          <option value="Limpeza Pós-Obra Especializada">Limpeza Pós-Obra</option>
-                          <option value="Suporte 360º para Eventos">Suporte para Eventos</option>
+                          <option value="Limpeza Pós-Obra Residencial e Comercial">Limpeza Pós-Obra Residencial/Comercial</option>
+                          <option value="Limpeza Pós-Obra Industrial e Galpões">Limpeza Pós-Obra Industrial/Galpões</option>
+                          <option value="Limpeza Pós-Reforma e Adequações">Limpeza Pós-Reforma</option>
+                          <option value="Limpeza Corporativa, Escritórios e Clínicas">Limpeza Corporativa / Escritórios</option>
+                          <option value="Limpeza de Condomínios e Grande Porte">Limpeza de Condomínios</option>
                           <option value="Limpeza Pré ou Pós-Mudança">Limpeza Pré/Pós-Mudança</option>
+                          <option value="Suporte 360º para Eventos">Suporte para Eventos</option>
                         </select>
                       </div>
                     </div>

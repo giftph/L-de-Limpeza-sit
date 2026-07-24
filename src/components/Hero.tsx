@@ -81,7 +81,7 @@ export default function Hero() {
           >
             <Sparkles className="w-4 h-4 text-brand-vibrant animate-pulse" />
             <span className="text-brand-vibrant text-xs font-extrabold uppercase tracking-widest">
-              Empresa de Limpeza Especializada em Goiânia - GO
+              Especialistas em Limpeza Pós-Obra
             </span>
           </motion.div>
 
@@ -90,9 +90,9 @@ export default function Hero() {
             variants={itemVariants}
             className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-[1.1] tracking-tight"
           >
-            Limpeza Pós-Obra, Comercial e Residencial{' '}
+            Especialistas em{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-vibrant to-emerald-400 drop-shadow-sm">
-              em Goiânia e Região.
+              Limpeza Pós-Obra.
             </span>
           </motion.h1>
 
@@ -101,7 +101,7 @@ export default function Hero() {
             variants={itemVariants}
             className="text-base sm:text-lg md:text-xl text-slate-200 mb-10 leading-relaxed max-w-2xl font-light"
           >
-            Soluções completas de <strong>limpeza profissional e pós-obra em Goiânia</strong>. Equipe especializada para imóveis residenciais de luxo, escritórios corporativos, consultórios e eventos com suporte 360º.
+            Segurança, agilidade e equipes altamente capacitadas com equipamentos profissionais para remoção técnica de poeira fina, cimento, rejunte, tinta e cola. Atendemos residências, empresas, condomínios, indústrias e estabelecimentos comerciais.
           </motion.p>
 
           {/* Actions */}
@@ -110,7 +110,7 @@ export default function Hero() {
             className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center"
           >
             <a
-              href="https://wa.me/5562981784453?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20grátis%20para%20serviço%20de%20limpeza%20em%20Goiânia."
+              href="https://wa.me/5562981784453?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20sem%20compromisso%20para%20limpeza%20pós-obra%20de%20alto%20padrão."
               target="_blank"
               rel="noreferrer"
               id="hero-whatsapp-cta"
@@ -118,16 +118,17 @@ export default function Hero() {
               className="bg-brand-dark hover:bg-brand-deep text-white px-8 py-4 rounded-xl font-bold text-lg btn-hover-effect transition-all flex items-center justify-center gap-3 shadow-lg shadow-brand-dark/20 group"
             >
               <MessageSquare className="w-5 h-5 text-brand-vibrant fill-brand-vibrant transition-transform group-hover:scale-110" />
-              <span>Solicitar Orçamento Grátis</span>
+              <span>Solicitar um Orçamento</span>
             </a>
             <a
-              href="#simulador"
-              onClick={(e) => handleScrollTo(e, '#simulador')}
-              id="hero-simulator-cta"
-              aria-label="Ir para o simulador de orçamento de limpeza"
+              href="https://wa.me/5562981784453?text=Olá!%20Gostaria%20de%20falar%20com%20um%20especialista%20em%20limpeza%20pós-obra."
+              target="_blank"
+              rel="noreferrer"
+              id="hero-specialist-cta"
+              aria-label="Falar com um especialista em limpeza pós-obra"
               className="bg-white/10 hover:bg-white/15 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-xl font-bold text-lg transition-all text-center flex items-center justify-center gap-2 hover:border-brand-vibrant/40"
             >
-              <span>Simular Preço Online</span>
+              <span>Fale com um Especialista</span>
               <ArrowRight className="w-4 h-4 text-brand-vibrant" />
             </a>
           </motion.div>
@@ -139,19 +140,19 @@ export default function Hero() {
           >
             <div className="space-y-1">
               <p className="text-2xl sm:text-3xl font-extrabold text-brand-vibrant">100%</p>
-              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Garantia de Entrega</p>
+              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Segurança & Entrega</p>
             </div>
             <div className="space-y-1">
-              <p className="text-2xl sm:text-3xl font-extrabold text-brand-vibrant">Sob Medida</p>
-              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Flexibilidade Total</p>
+              <p className="text-2xl sm:text-3xl font-extrabold text-brand-vibrant">Pós-Obra</p>
+              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Especialidade Principal</p>
             </div>
             <div className="space-y-1">
-              <p className="text-2xl sm:text-3xl font-extrabold text-brand-vibrant">24/7</p>
-              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Suporte para Eventos</p>
+              <p className="text-2xl sm:text-3xl font-extrabold text-brand-vibrant">Agilidade</p>
+              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Equipe Treinada</p>
             </div>
             <div className="space-y-1">
-              <p className="text-2xl sm:text-3xl font-extrabold text-brand-vibrant">Goiânia</p>
-              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Atendimento Regional</p>
+              <p className="text-2xl sm:text-3xl font-extrabold text-brand-vibrant">Ampla</p>
+              <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">Cobertura Regional</p>
             </div>
           </motion.div>
         </motion.div>

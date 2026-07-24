@@ -11,33 +11,43 @@ interface FAQItem {
 const faqData: FAQItem[] = [
   {
     id: '1',
-    question: 'Como funciona a vistoria técnica e orçamento?',
-    answer: 'Nossa equipe realiza uma vistoria técnica rápida (presencial ou via foto/vídeo detalhado) para avaliar a metragem, tipo de piso e sujidade. Com base nisso, enviamos um orçamento sob medida sem qualquer custo ou compromisso.'
+    question: 'Quanto custa uma limpeza pós-obra e como solicitar um orçamento?',
+    answer: 'O custo de uma limpeza pós-obra depende da metragem do imóvel (m²), do grau de sujidade e do tipo de acabamento. Realizamos vistorias presenciais ou análises técnicas por fotos/vídeos sem nenhum custo ou compromisso. Basta clicar no botão do WhatsApp para solicitar o seu orçamento sob medida.'
   },
   {
     id: '2',
-    question: 'O que está incluso no serviço de Limpeza Pós-Obra?',
-    answer: 'A limpeza pós-obra inclui a remoção técnica minuciosa de resíduos finos de construção, névoa de gesso, respingos de tinta acrílica/esmalte, rejunte, marcas de silicone em esquadrias, vidros e polimento inicial de pisos.'
+    question: 'Quanto tempo leva para realizar uma limpeza pós-obra ou corporativa?',
+    answer: 'A grande maioria dos projetos residenciais e comerciais de até 300m² é finalizada e entregue impecável em 1 a 2 dias úteis com nossas equipes dimensionadas. Para galpões, áreas industriais ou grandes condomínios, definimos um cronograma com datas e prazos rigorosamente cumpridos.'
   },
   {
     id: '3',
-    question: 'A L de Limpeza fornece todos os produtos e equipamentos?',
-    answer: 'Sim! Levamos toda a infraestrutura necessária: enceradeiras industriais, aspiradores de pó de alta potência, extratoras, lavadoras de alta pressão e produtos biodegradáveis específicos para cada superfície.'
+    question: 'A L de Limpeza atende residências, apartamentos e casas?',
+    answer: 'Sim! Atendemos residências de alto padrão, apartamentos recém-entregues, casas e imóveis em reforma, garantindo a eliminação completa da poeira fina de obra e assepsia profunda de armários, banheiros, cozinhas e esquadrias.'
   },
   {
     id: '4',
-    question: 'Vocês realizam limpeza comercial fora do horário de expediente?',
-    answer: 'Sim. Oferecemos cronogramas flexíveis (período noturno, madrugadas ou finais de semana) para que sua rotina de negócios em escritórios, clínicas e consultórios não seja interrompida.'
+    question: 'Vocês atendem empresas, escritórios, lojas, clínicas e escolas?',
+    answer: 'Com certeza! Oferecemos serviços de limpeza comercial e corporativa para escritórios, clínicas médicas, consultórios, lojas, escolas e salões comerciais. Podemos atuar em horários flexíveis (inclusive noturno) para não interromper suas atividades de negócios.'
   },
   {
     id: '5',
-    question: 'Qual é o prazo médio de execução dos serviços?',
-    answer: 'A maioria dos serviços em imóveis residenciais ou comerciais de até 300m² é concluída em 1 a 2 dias com equipes dimensionadas. Para áreas maiores ou eventos, alocamos equipes reforçadas.'
+    question: 'Vocês atendem condomínios, galpões e indústrias?',
+    answer: 'Sim! Possuímos infraestrutura completa com varredeiras e lavadoras de alta pressão para atender condomínios residenciais e comerciais, galpões industriais, lajes corporativas e instalações de grande porte com equipe totalmente treinada e equipada com EPIs.'
   },
   {
     id: '6',
-    question: 'Como faço para agendar meu atendimento?',
-    answer: 'Basta clicar no botão do WhatsApp ou preencher nosso formulário online. Respondemos rapidamente com opções de datas para vistoria ou atendimento imediato.'
+    question: 'Como é feita a remoção de poeira fina, cimento, rejunte, tinta e cola?',
+    answer: 'Utilizamos produtos de assepsia e desincrustantes profissionais biodegradáveis específicos para cada material, associados a técnicas de raspagem segura e aspiração HEPA. Isso garante a remoção pesada de resíduos de construção sem arranhar vidros, metais, espelhos ou porcelanatos.'
+  },
+  {
+    id: '7',
+    question: 'A L de Limpeza fornece todos os produtos e equipamentos profissionais?',
+    answer: 'Sim! Nossa equipe chega ao local com 100% da infraestrutura necessária: enceradeiras industriais, extratoras de alta potência, aspiradores de pós finos, lavadoras de alta pressão, escadas, insumos e produtos regulamentados.'
+  },
+  {
+    id: '8',
+    question: 'Quais cidades e regiões são atendidas pela empresa?',
+    answer: 'Atendemos ampla região geográfica incluindo Goiânia, Aparecida de Goiânia, Anápolis, Brasília, Senador Canedo e demais cidades vizinhas conforme a necessidade do cliente.'
   }
 ];
 

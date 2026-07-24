@@ -95,10 +95,10 @@ export default function ServiceAreas() {
             <span>Atendimento Regional</span>
           </div>
           <h2 className="text-3xl md:text-4xl font-extrabold text-brand-dark tracking-tight mb-4">
-            Cidades e Bairros Atendidos
+            Cidades e Regiões Atendidas
           </h2>
-          <p className="text-slate-600 max-w-2xl mx-auto text-base md:text-lg">
-            Prestamos serviços de limpeza técnica especializada em toda Goiânia e região metropolitana com frota e equipes locais.
+          <p className="text-slate-600 max-w-3xl mx-auto text-base md:text-lg">
+            Atendemos <strong>residências, empresas, condomínios, indústrias e estabelecimentos comerciais</strong> em Goiânia, Aparecida de Goiânia, Anápolis, Brasília, Senador Canedo e demais regiões conforme a necessidade do cliente.
           </p>
 
           {/* Search Bar */}

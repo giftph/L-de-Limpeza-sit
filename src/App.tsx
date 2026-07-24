@@ -7,6 +7,7 @@ import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
+import Diferenciais from './components/Diferenciais';
 import BeforeAfterSlider from './components/BeforeAfterSlider';
 import Calculator from './components/Calculator';
 import Portfolio from './components/Portfolio';
@@ -24,6 +25,7 @@ export default function App() {
       <main>
         <Hero />
         <Services />
+        <Diferenciais />
         <Calculator />
         <BeforeAfterSlider />
         <Portfolio />

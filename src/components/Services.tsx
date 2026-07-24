@@ -46,15 +46,15 @@ export default function Services() {
             Nossas Especialidades
           </span>
           <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight mt-2">
-            Serviços de Limpeza Profissional e Pós-Obra em Goiânia
+            Serviços Especializados em Limpeza Pós-Obra e Corporativa
           </h2>
           <p className="text-slate-600 mt-4 text-lg">
-            Combinamos maquinário industrial de ponta, produtos de alta assepsia e equipes capacitadas para <strong>limpeza pós-obra, comercial, pós-reforma e residencial</strong> em Goiânia e região metropolitana.
+            A L de Limpeza oferece soluções completas para <strong>limpeza pós-obra residencial, comercial, pós-reforma, condomínios, galpões, escritórios, clínicas, escolas e ambientes de grande porte</strong> com total segurança e profissionalismo.
           </p>
         </div>
 
         {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {servicesData.map((service, index) => {
             const IconComponent = iconMap[service.iconName] || Wrench;
             return (
